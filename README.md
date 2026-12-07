@@ -1,6 +1,4 @@
-Bem-vindo(a) ao meu perfil 👋
-
-## 🙋🏾‍♂️ Sobre mim
+## Sobre mim
 
 Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software e tecnologia. Atualmente, estou aprimorando meus conhecimentos por meio de estudos e projetos práticos, buscando evoluir minhas habilidades em programação.
 
@@ -16,7 +14,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
   </a>
 </div>
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 <div style="display: inline_block"><br>
   <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -28,7 +26,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
 
 <br>
 
-### 📚 Começando a estudar
+### Começando a estudar
 
 <div>
   <br>
@@ -38,20 +36,20 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
 
 <br>
 
-## 📌 Projetos em destaque
+## Projetos em destaque
 
-- 🍔 **[BigBite](https://github.com/Ianisaque/bigbite)**  
+-  **[BigBite](https://github.com/Ianisaque/bigbite)**  🍔
   Sistema de pedidos.
 
-- 📚 **[Biblioteca MySQL](https://github.com/Ianisaque/biblioteca-mysql)**  
+-  **[Biblioteca MySQL](https://github.com/Ianisaque/biblioteca-mysql)**  📚
   Projeto de banco de dados para gerenciamento de uma biblioteca.
 
-- 🎮 **[Jogo de Adivinhação](https://github.com/Ianisaque/JogoAdivinhacao)**  
+-  **[Jogo de Adivinhação](https://github.com/Ianisaque/JogoAdivinhacao)**  🎮
   Projeto desenvolvido em Java para praticar lógica de programação.
 
 <br>
 
-## 📫 Contato
+## Contato
 
 Para entrar em contato, acesse as redes sociais abaixo!
 
