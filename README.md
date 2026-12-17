@@ -11,7 +11,6 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
   <a href="https://github.com/Ianisaque">
     <img height="180em"
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ianisaque&layout=compact&langs_count=8&theme=tokyonight&v=2"/>
-    src=""/>
   </a>
 </div>
 
