@@ -26,7 +26,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
 
 <br>
 
-### Começando a estudar
+### Estudando
 
 <div>
   <br>
