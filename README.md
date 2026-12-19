@@ -28,7 +28,7 @@
 <div align="center">
 <a href="https://github.com/Ianisaque/bigbite"><img src="assets/p1.svg" width="32%" alt="BigBite"/></a>
 <a href="https://github.com/Ianisaque/biblioteca-mysql"><img src="assets/p2.svg" width="32%" alt="Biblioteca MySQL"/></a>
-<a href="https://github.com/Ianisaque/JogoAdivinhacao"><img src="assets/p3.svg" width="32%" alt="Jogo de Adivinhação"/></a>
+<a href="https://github.com/Ianisaque/gerador-senhas"><img src="assets/p3.svg" width="32%" alt="Gerador de Senhas"/></a>
 </div>
 
 <img src="assets/s05.svg" width="100%" alt="05 atividade"/>
