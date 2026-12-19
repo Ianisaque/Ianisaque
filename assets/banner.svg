@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="300" viewBox="0 0 830 300" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace"><defs><radialGradient id="glow" cx="85%" cy="50%" r="60%"><stop offset="0" stop-color="#00ff66" stop-opacity=".16"/><stop offset="1" stop-color="#00ff66" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#00ff66" stroke-opacity=".05"/></pattern>
+<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#eafff2"/><stop offset="1" stop-color="#00ff66"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="6"/></filter></defs><rect width="830" height="300" rx="14" fill="#070b08" stroke="#143d22"/>
+<rect width="830" height="300" rx="14" fill="url(#grid)"/><rect width="830" height="300" rx="14" fill="url(#glow)"/>
+<rect x="0" y="0" width="830" height="3" fill="#00ff66" opacity=".08"><animate attributeName="y" values="0;300" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="44" cy="48" r="4" fill="#00ff66"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="58" y="52" font-size="12" fill="#5f8a6f">~/Ianisaque · online · Distrito Federal</text>
+<text x="40" y="128" font-size="58" font-weight="800" fill="url(#name)">Ianisaque</text>
+<text x="40" y="165" font-size="11.5" fill="#00ff66" letter-spacing="1.5">ANÁLISE E DESENV. DE SISTEMAS · JAVA · FRONT-END</text>
+<text x="40" y="208" font-size="17" font-weight="700" fill="#d6f5e0"><tspan fill="#00ff66">›</tspan> aprendendo em loop</text>
+<rect x="223" y="194" width="9" height="18" fill="#00ff66"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="40" y="250" font-size="11" fill="#5f8a6f" letter-spacing="2">JAVA · FRONT-END · BANCO DE DADOS</text>
+<rect x="470" y="62" width="320" height="176" rx="10" fill="#050805" stroke="#143d22"/>
+<circle cx="490" cy="80" r="4.5" fill="#ff5f56"/><circle cx="506" cy="80" r="4.5" fill="#ffbd2e"/><circle cx="522" cy="80" r="4.5" fill="#00ff66"/>
+<text x="640" y="84" font-size="11" fill="#5f8a6f">ian.js</text>
+<line x1="470" y1="96" x2="790" y2="96" stroke="#143d22"/><text x="484" y="120" font-size="12.5" xml:space="preserve"><tspan fill="#5f8a6f">1</tspan><tspan fill="#00ff66">  const </tspan><tspan fill="#7cffb2">ian</tspan><tspan fill="#d6f5e0"> = {</tspan></text><text x="484" y="140" font-size="12.5" xml:space="preserve"><tspan fill="#5f8a6f">2</tspan><tspan fill="#d6f5e0">    local: </tspan><tspan fill="#7cffb2">"Distrito Federal"</tspan><tspan fill="#d6f5e0">,</tspan></text><text x="484" y="160" font-size="12.5" xml:space="preserve"><tspan fill="#5f8a6f">3</tspan><tspan fill="#d6f5e0">    estudo: </tspan><tspan fill="#7cffb2">"ADS · Estácio"</tspan><tspan fill="#d6f5e0">,</tspan></text><text x="484" y="180" font-size="12.5" xml:space="preserve"><tspan fill="#5f8a6f">4</tspan><tspan fill="#d6f5e0">    foco: </tspan><tspan fill="#7cffb2">["java","front-end","sql"]</tspan><tspan fill="#d6f5e0">,</tspan></text><text x="484" y="200" font-size="12.5" xml:space="preserve"><tspan fill="#5f8a6f">5</tspan><tspan fill="#d6f5e0">    meta: </tspan><tspan fill="#7cffb2">"Full Stack"</tspan><tspan fill="#d6f5e0">,</tspan></text><text x="484" y="220" font-size="12.5" xml:space="preserve"><tspan fill="#5f8a6f">6</tspan><tspan fill="#d6f5e0">  };</tspan><tspan fill="#7cffb2"></tspan><tspan fill="#d6f5e0"></tspan></text></svg>
