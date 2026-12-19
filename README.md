@@ -47,5 +47,4 @@
 
 <div align="center">
 <img src="assets/footer.svg" width="100%" alt="build passed"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:003d1a,100:00ff66" width="100%"/>
 </div>
