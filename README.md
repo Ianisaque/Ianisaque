@@ -6,7 +6,7 @@
 <a href="mailto:ianisaque77@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-0b120d?style=for-the-badge&logo=gmail&logoColor=00ff66&labelColor=0b120d" alt="E-mail"/></a>
 <a href="https://wa.me/5561981618667"><img src="https://img.shields.io/badge/WHATSAPP-0b120d?style=for-the-badge&logo=whatsapp&logoColor=00ff66&labelColor=0b120d" alt="WhatsApp"/></a>
 <a href="https://instagram.com/iann_rb"><img src="https://img.shields.io/badge/INSTAGRAM-0b120d?style=for-the-badge&logo=instagram&logoColor=00ff66&labelColor=0b120d" alt="Instagram"/></a>
-<a href="https://github.com/Ianisaque/Ianisaque/raw/main/Curriculo_Ian_Rabelo_Barros.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-00ff66?style=for-the-badge&logo=readthedocs&logoColor=0b120d&labelColor=00ff66" alt="Baixar currículo"/></a>
+<a href="https://github.com/Ianisaque/Ianisaque/raw/main/Curriculo_Ian_Rabelo_Barros.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-0b120d?style=for-the-badge&logo=readthedocs&logoColor=00ff66&labelColor=0b120d" alt="Baixar currículo"/></a>
 
 </div>
 
